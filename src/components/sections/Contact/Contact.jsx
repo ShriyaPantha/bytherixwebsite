@@ -1,26 +1,54 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send, Loader2, CheckCircle2 } from 'lucide-react';
+import { FaYoutube, FaFacebookF, FaInstagram, FaTiktok } from 'react-icons/fa6';
 import Container from '../../common/Container';
 
 const CONTACT_INFO = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'hello@bytherix.com',
-    href: 'mailto:hello@bytherix.com',
+    value: 'demonhunters402@gmail.com',
+    href: 'mailto:demonhunters402@gmail.com',
   },
   {
     icon: Phone,
     label: 'Phone',
-    value: '+977 98XXXXXXXX',
-    href: 'tel:+97798XXXXXXXX',
+    value: '+977 9861165413',
+    href: 'tel:+9779861165413',
   },
   {
     icon: MapPin,
     label: 'Location',
     value: 'Kathmandu, Nepal',
     href: null,
+  },
+];
+
+const SOCIAL_LINKS = [
+  {
+    platform: 'YouTube',
+    href: 'https://www.youtube.com/@Bytherix_1',
+    Icon: FaYoutube,
+    hoverClass: 'group-hover:text-[#FF0000]',
+  },
+  {
+    platform: 'Facebook',
+    href: 'https://www.facebook.com/profile.php?id=61591150259850',
+    Icon: FaFacebookF,
+    hoverClass: 'group-hover:text-[#1877F2]',
+  },
+  {
+    platform: 'Instagram',
+    href: 'https://www.instagram.com/bytherix_/',
+    Icon: FaInstagram,
+    hoverClass: 'bg-gradient-to-br from-[#F58529] via-[#DD2A7B] to-[#8134AF] bg-clip-text text-transparent',
+  },
+  {
+    platform: 'TikTok',
+    href: 'https://www.tiktok.com/@bytherix',
+    Icon: FaTiktok,
+    hoverClass: 'group-hover:text-[#25F4EE]',
   },
 ];
 
@@ -120,6 +148,62 @@ export default function Contact() {
                 <div key={item.label}>{content}</div>
               );
             })}
+
+            <motion.div
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-4 rounded-card border border-white/8 bg-white/[0.03] px-4 py-4 shadow-[0_10px_30px_rgba(0,0,0,0.2)] backdrop-blur-sm"
+            >
+              <p
+                className="text-[11px] font-semibold uppercase tracking-[0.24em] text-brand-teal-400"
+                style={{ fontFamily: 'Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }}
+              >
+                Follow us
+              </p>
+
+              <div className="mt-4 flex flex-wrap items-center gap-3 md:justify-center lg:justify-start">
+                {SOCIAL_LINKS.map((social, i) => {
+                  const Icon = social.Icon;
+                  return (
+                    <motion.a
+                      key={social.platform}
+                      href={social.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      initial={{ opacity: 0, y: 18, scale: 0.94 }}
+                      whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                      viewport={{ once: true, amount: 0.25 }}
+                      transition={{ duration: 0.35, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                      whileHover={{ y: -5, scale: 1.08, boxShadow: '0 12px 30px rgba(23, 182, 167, 0.16)' }}
+                      title={social.platform}
+                      className="group grid h-[54px] w-[54px] place-items-center rounded-full border border-white/8 bg-white/5 shadow-[0_8px_24px_rgba(0,0,0,0.2)] backdrop-blur-md transition-all duration-300"
+                    >
+                      <Icon className={`h-6 w-6 text-white/90 transition-all duration-300 ${social.hoverClass}`} />
+                    </motion.a>
+                  );
+                })}
+              </div>
+
+              <div className="mt-5 space-y-3 border-t border-white/8 pt-4">
+                <div>
+                  <p className="text-sm font-medium text-white/80">Office Hours</p>
+                  <p className="mt-1 text-sm leading-6 text-white/50">
+                    Monday – Friday
+                    <br />
+                    9:00 AM – 6:00 PM (NPT)
+                  </p>
+                </div>
+                <div>
+                  <p className="text-sm font-medium text-white/80">Response Time</p>
+                  <p className="mt-1 flex items-center gap-2 text-sm leading-6 text-white/50">
+                    We usually respond within 24 hours.
+                    <span className="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.6)] animate-pulse" />
+                  </p>
+                </div>
+              </div>
+            </motion.div>
           </motion.div>
 
           {/* Right — form */}
