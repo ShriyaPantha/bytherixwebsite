@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Shared keyframes. Framer Motion handles most scroll/hover choreography;
+   these cover ambient/CSS-only effects (floating, shimmer, gradient pan).
+   ========================================================================== */
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes float-slower {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes gradient-pan {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(23, 182, 167, 0.45); }
+  70% { box-shadow: 0 0 0 14px rgba(23, 182, 167, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(23, 182, 167, 0); }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-float-slower {
+  animation: float-slower 8s ease-in-out infinite;
+}
+
+.animate-gradient-pan {
+  background-size: 200% 200%;
+  animation: gradient-pan 6s ease infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-slower,
+  .animate-gradient-pan,
+  .animate-pulse-ring {
+    animation: none !important;
+  }
+}

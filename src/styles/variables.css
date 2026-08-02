@@ -1,0 +1,55 @@
+/* ==========================================================================
+   Bytherix Design Tokens
+   Derived from brand reference: navy/indigo primary, red secondary,
+   teal/cyan tech accent, dark tech sections, warm gradient CTAs.
+   ========================================================================== */
+
+@theme {
+  /* --- Brand colors --- */
+  --color-brand-navy-950: #060a1a;
+  --color-brand-navy-900: #0a1230;
+  --color-brand-navy-800: #0f1a45;
+  --color-brand-navy-700: #16225c;
+  --color-brand-navy-600: #1d2c74;
+
+  --color-brand-red-600: #c81e2c;
+  --color-brand-red-500: #e0222f;
+  --color-brand-red-400: #ea4553;
+
+  --color-brand-teal-500: #17b6a7;
+  --color-brand-teal-400: #2fd6c4;
+
+  --color-brand-cyan-400: #38bdf8;
+
+  /* Dark tech surface (products/services sections) */
+  --color-surface-950: #05070d;
+  --color-surface-900: #0a0e17;
+  --color-surface-800: #10141f;
+  --color-surface-700: #171c2b;
+
+  /* Neutral / paper */
+  --color-paper-50: #fafafa;
+  --color-paper-100: #f4f4f2;
+  --color-paper-200: #e9e9e6;
+
+  /* --- Fonts --- */
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  /* --- Radii --- */
+  --radius-card: 1rem;
+  --radius-pill: 999px;
+
+  /* --- Shadows --- */
+  --shadow-card: 0 10px 30px -10px rgb(10 18 48 / 0.25);
+  --shadow-glow-teal: 0 0 40px -8px rgb(23 182 167 / 0.45);
+  --shadow-glow-red: 0 0 40px -8px rgb(200 30 44 / 0.4);
+}
+
+/* Reusable gradients as CSS custom properties (used via arbitrary values) */
+:root {
+  --gradient-cta: linear-gradient(90deg, #e0672a 0%, #17b6a7 100%);
+  --gradient-hero-mesh: radial-gradient(circle at 15% 20%, rgba(23, 182, 167, 0.12), transparent 40%),
+    radial-gradient(circle at 85% 10%, rgba(200, 30, 44, 0.10), transparent 35%),
+    radial-gradient(circle at 50% 100%, rgba(29, 44, 116, 0.35), transparent 55%);
+}

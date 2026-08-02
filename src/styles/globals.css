@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "./variables.css";
+@import "./animations.css";
+
+@layer base {
+  * {
+    @apply border-brand-navy-800/10;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper-50 text-brand-navy-900 antialiased;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    @apply bg-brand-teal-400/30 text-brand-navy-900;
+  }
+
+  /* Visible keyboard focus everywhere */
+  :focus-visible {
+    outline: 2px solid var(--color-brand-teal-500);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-hero-mesh {
+    background-image: var(--gradient-hero-mesh);
+  }
+
+  .bg-gradient-cta {
+    background-image: var(--gradient-cta);
+  }
+}
