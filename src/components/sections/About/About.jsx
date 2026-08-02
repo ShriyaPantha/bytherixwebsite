@@ -51,7 +51,7 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-xs font-semibold tracking-[0.3em] uppercase text-brand-teal-500 text-center"
+          className="text-left text-xs font-semibold tracking-[0.3em] uppercase text-brand-teal-500"
         >
           Who We Are
         </motion.p>
@@ -61,7 +61,7 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-4 font-display font-semibold text-[2.75rem] sm:text-6xl leading-[0.98] tracking-[-0.02em] text-brand-navy-950 text-center max-w-3xl mx-auto"
+          className="mt-4 max-w-3xl pl-2 text-left font-display text-[2.75rem] font-semibold leading-[0.98] tracking-[-0.02em] text-brand-navy-950 sm:text-6xl sm:pl-3"
         >
           Empowering the next generation of tech innovators
         </motion.h2>
@@ -160,11 +160,11 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mt-20 text-center font-display font-semibold text-xl sm:text-2xl text-brand-navy-950 max-w-2xl mx-auto leading-snug tracking-tight"
+          className="mt-20 text-center font-display font-semibold text-xl sm:text-2xl text-white max-w-2xl mx-auto leading-snug tracking-tight [text-shadow:0_0_18px_rgba(255,255,255,0.28)]"
         >
           Whether you're taking your first step into tech, or a business
           looking to innovate —{' '}
-          <span className="text-brand-teal-500">Bytherix is your partner</span>{' '}
+          <span className="text-brand-teal-500 [text-shadow:0_0_18px_rgba(34,211,238,0.22)]">Bytherix is your partner</span>{' '}
           in learning, building, and growing.
         </motion.p>
       </Container>
