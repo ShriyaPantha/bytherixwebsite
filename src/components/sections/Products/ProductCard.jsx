@@ -14,7 +14,7 @@ export default function ProductCard({ product, index }) {
     >
       <div className="overflow-hidden">
         <div className="transition-transform duration-500 group-hover:scale-105">
-          <ProductVisual variant={product.visual} id={product.id} />
+          <ProductVisual variant={product.visual} />
         </div>
       </div>
 
