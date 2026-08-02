@@ -1,14 +1,13 @@
 import Container from "../../common/Container";
 import HeroContent from "./HeroContent";
 import HeroImage from "./HeroImage";
-import HeroStats from "./HeroStats";
 import HeroBackground from "./HeroBackground";
 
 export default function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-paper-50 pt-23 pb-10 sm:pb-12 lg:pb-14"
+      className="relative overflow-hidden bg-paper-50 pt-23 pb-8 sm:pb-10 lg:pb-12"
     >
       <HeroBackground />
       <div className="pointer-events-none absolute inset-0 bg-hero-mesh" />
@@ -37,9 +36,6 @@ export default function Hero() {
         <HeroImage />
       </Container>
 
-      <Container className="relative z-10 mt-12 flex justify-center sm:mt-14 lg:mt-16">
-        <HeroStats />
-      </Container>
     </section>
   );
 }
