@@ -45,7 +45,7 @@ export default function Navbar() {
         </motion.a>
 
         {/* Search bar */}
-        <div className="hidden md:flex flex-1 max-w-md">
+        <div className="flex flex-1 min-w-0 max-w-md">
           <motion.div
             whileHover={{ scale: 1.01 }}
             className="flex items-center w-full rounded-pill border border-brand-navy-950/15 pl-4 pr-2 py-2 focus-within:border-brand-teal-500 focus-within:shadow-[0_0_0_4px_rgba(20,184,166,0.12)] transition-all duration-300"
