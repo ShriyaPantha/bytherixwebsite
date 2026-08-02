@@ -32,36 +32,12 @@ export default function Hero() {
       </div>
 
      
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-20 sm:h-24 lg:h-28"
-      >
-        <div
-          className="absolute bottom-0 left-0 h-full w-[62%] sm:w-[46%] lg:w-[34%]"
-          style={{
-            background: "linear-gradient(200deg, #f6f6f4 0%, #ececea 100%)",
-            clipPath: "polygon(0% 0%, 100% 100%, 0% 100%)",
-          }}
-        >
-          <div
-            className="absolute inset-0 opacity-[0.5]"
-            style={{
-              backgroundImage:
-                "repeating-linear-gradient(115deg, rgba(255,255,255,0.9) 0px, rgba(255,255,255,0.9) 1px, transparent 1px, transparent 26px)",
-              clipPath: "polygon(0% 0%, 100% 100%, 0% 100%)",
-            }}
-          />
-        </div>
-        {/* small teal ring accent, as seen bottom-left in the reference */}
-        <span className="absolute left-[10%] bottom-[28%] h-3.5 w-3.5 rounded-full border-2 border-brand-teal-400/70 sm:left-[9%]" />
-      </div>
-
       <Container className="relative z-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-4">
         <HeroContent />
         <HeroImage />
       </Container>
 
-      <Container className="relative z-10 mt-8 sm:mt-6 lg:mt-5">
+      <Container className="relative z-10 mt-12 flex justify-center sm:mt-14 lg:mt-16">
         <HeroStats />
       </Container>
     </section>

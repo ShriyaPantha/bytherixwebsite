@@ -58,7 +58,7 @@ export default function HeroContent() {
       {/* Supporting description — restored to original content, shortened for readability */}
       <motion.p
         variants={item}
-        className="mt-3 max-w-[48ch] font-body text-base leading-relaxed text-brand-navy-900/70 sm:text-[17px]"
+        className="mt-4 max-w-[48ch] font-body text-base leading-relaxed text-brand-navy-900/70 sm:text-[17px]"
       >
         One platform for cybersecurity, AI, web development, mobile apps, game
         development, IoT, robotics, embedded systems, cloud, PCB design, and
@@ -68,11 +68,11 @@ export default function HeroContent() {
       {/* CTAs — restored to original pair and order */}
       <motion.div
         variants={item}
-        className="mt-7 flex flex-wrap items-center gap-4"
+        className="mt-28 flex flex-wrap items-center gap-7 sm:mt-32 lg:mt-36"
       >
         <button
           onClick={() => scrollToSection("courses")}
-          className="group inline-flex items-center gap-2.5 rounded-pill bg-gradient-cta px-7 py-3.5 font-display text-[15px] font-bold text-white shadow-glow-teal transition-transform duration-300 hover:-translate-y-0.5 active:translate-y-0"
+          className="group inline-flex items-center gap-2.5 rounded-pill bg-[#2563EB] px-7 py-3.5 font-display text-[15px] font-bold text-white shadow-[0_10px_25px_-10px_rgba(37,99,235,0.5)] transition-transform duration-300 hover:-translate-y-0.5 active:translate-y-0"
         >
           Explore Courses
           <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -80,10 +80,10 @@ export default function HeroContent() {
 
         <button
           onClick={() => scrollToSection("services")}
-          className="group inline-flex items-center gap-2.5 rounded-pill border border-brand-navy-950/20 bg-transparent px-7 py-3.5 font-display text-[15px] font-bold text-brand-navy-950 transition-colors duration-300 hover:border-brand-navy-950/40 hover:bg-brand-navy-950/[0.04]"
+          className="group inline-flex items-center gap-2.5 rounded-pill border border-[#22C55E] bg-white px-7 py-3.5 font-display text-[15px] font-bold text-[#22C55E] transition-colors duration-300 hover:border-[#16A34A] hover:bg-[#F0FDF4]"
         >
           Explore Services
-          <ArrowUpRight className="h-4 w-4 text-brand-navy-950/50 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          <ArrowUpRight className="h-4 w-4 text-[#22C55E] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </button>
       </motion.div>
     </motion.div>
