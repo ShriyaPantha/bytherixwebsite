@@ -46,7 +46,7 @@ export default function MobileMenu({ open, onClose }) {
             animate="visible"
             exit="hidden"
             transition={{ type: 'spring', stiffness: 320, damping: 32 }}
-            className="fixed right-0 top-0 z-50 h-full w-[80%] max-w-xs bg-white shadow-2xl lg:hidden flex flex-col"
+            className="fixed right-0 top-0 z-50 h-screen w-[80%] max-w-xs bg-white shadow-2xl lg:hidden flex flex-col overflow-hidden"
           >
             <div className="flex items-center justify-end px-5 py-5">
               <button
@@ -57,26 +57,28 @@ export default function MobileMenu({ open, onClose }) {
                 <X className="h-6 w-6 text-brand-navy-950" />
               </button>
             </div>
-            <motion.ul
-              variants={listVariants}
-              initial="hidden"
-              animate="visible"
-              className="flex flex-col gap-1 px-6 mt-4"
-            >
-              {NAV_LINKS.map((link) => (
-                <motion.li key={link.href} variants={itemVariants}>
-                  <button
-                    onClick={() => {
-                      scrollToSection(link.href);
-                      onClose();
-                    }}
-                    className="w-full text-left py-3 text-lg font-display font-semibold text-brand-navy-950 border-b border-brand-navy-950/5"
-                  >
-                    {link.label}
-                  </button>
-                </motion.li>
-              ))}
-            </motion.ul>
+            <div className="flex-1 overflow-y-auto">
+              <motion.ul
+                variants={listVariants}
+                initial="hidden"
+                animate="visible"
+                className="flex flex-col gap-1 px-6 mt-4"
+              >
+                {NAV_LINKS.map((link) => (
+                  <motion.li key={link.href} variants={itemVariants}>
+                    <button
+                      onClick={() => {
+                        scrollToSection(link.href);
+                        onClose();
+                      }}
+                      className="w-full text-left py-3 text-lg font-display font-semibold text-brand-navy-950 border-b border-brand-navy-950/5"
+                    >
+                      {link.label}
+                    </button>
+                  </motion.li>
+                ))}
+              </motion.ul>
+            </div>
           </motion.div>
         </>
       )}
