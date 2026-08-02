@@ -19,7 +19,7 @@ import pcb from "../../../assets/heroicon/pcbicon.png";
 import mobile from "../../../assets/heroicon/mobileicon.png";
 import { cn } from "../../../utils/cn";
 
-const RADIUS = 38; // percent, distance of each node from center
+const RADIUS = 34; // percent, distance of each node from center
 const NODE_SIZE = 92; // px, base card width at desktop scale
 
 const NODES = [
@@ -90,7 +90,7 @@ export default function HeroImage() {
       initial={{ opacity: 0, scale: 0.94 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.8, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-      className="relative mx-auto w-full max-w-150 lg:max-w-140"
+      className="relative mx-auto w-full max-w-150 lg:max-w-[34rem] lg:translate-x-[-20%] xl:translate-x-[-14%]"
       style={{ perspective: 1400 }}
     >
       {/* Restored geometric panel — the original navy angular block,
@@ -108,7 +108,7 @@ export default function HeroImage() {
       />
       <div
         aria-hidden="true"
-        className="absolute -z-10 left-[-4%] right-[-5%] top-[-6%] bottom-[-6%] sm:left-[-3%] sm:right-[-7%] sm:top-[-9%] sm:bottom-[-9%] lg:left-[54%] lg:right-[-4%] lg:top-[-5%] lg:bottom-[-5%]"
+        className="absolute -z-10 left-[-4%] right-[-5%] top-[-8%] bottom-[-18%] sm:left-[-3%] sm:right-[-7%] sm:top-[-9%] sm:bottom-[-22%] lg:left-[44%] lg:right-[-2%] lg:top-[-6%] lg:bottom-[-30%]"
         style={{
           background:
             "linear-gradient(155deg, #0f1a45 0%, #0a1230 55%, #060a1a 100%)",
@@ -131,7 +131,7 @@ export default function HeroImage() {
         <div className="absolute left-[12%] bottom-[8%] h-44 w-44 rounded-full bg-brand-red-500/20 blur-[80px]" />
       </div>
 
-      <div className="lg:translate-x-[26%]">
+      <div className="lg:translate-x-[-16%] xl:translate-x-[-10%]">
         <div
           ref={containerRef}
           onMouseMove={handleMouseMove}
@@ -234,7 +234,7 @@ export default function HeroImage() {
     className="h-full w-full object-cover"
   />
 </span>
-                      <span className="font-body text-[10px] font-semibold leading-tight text-white/90">
+                      <span className="font-body text-[10px] font-semibold leading-tight text-[#94A3B8] [text-shadow:0_1px_0_rgba(255,255,255,0.35)]">
                         {node.label}
                       </span>
                     </div>
