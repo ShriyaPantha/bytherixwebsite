@@ -1,3 +1,4 @@
+// src/components/sections/Hero/HeroContent.jsx
 import { motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { scrollToSection } from "../../../utils/scrollToSection";
@@ -19,8 +20,9 @@ const item = {
 /**
  * HeroContent
  * Left column: original Bytherix badge, headline, and service
- * summary, kept to the source content — only the typography,
- * spacing, and motion are new.
+ * summary — content untouched, vertical rhythm normalized to a
+ * consistent spacing scale (6 → 6 → 10) instead of the previous
+ * ad-hoc mt-28/32/36 gap before the CTAs.
  */
 export default function HeroContent() {
   return (
@@ -44,31 +46,31 @@ export default function HeroContent() {
         </span>
       </motion.div>
 
-      {/* Headline — restored to original */}
+      {/* Headline */}
       <motion.h1
         variants={item}
-        className="mt-2 font-display font-extrabold tracking-tight text-brand-navy-950 text-[16vw] leading-[0.95] xs:text-7xl sm:text-8xl lg:text-[5.5rem] xl:text-[6.25rem]"
+        className="mt-6 font-display font-extrabold tracking-tight text-brand-navy-950 leading-[0.9] text-[3.75rem] sm:text-[5.5rem] lg:text-[5.75rem] xl:text-[6.25rem]"
       >
         WE{" "}
-        <span className="bg-gradient-to-r from-brand-red-600 via-brand-red-500 to-brand-red-400 bg-clip-text text-transparent">
+        <span className="bg-gradient-to-r from-brand-red-600 via-brand-red-500 to-brand-red-600 bg-clip-text text-transparent">
           BUILD
         </span>
       </motion.h1>
 
-      {/* Supporting description — restored to original content, shortened for readability */}
+      {/* Supporting description */}
       <motion.p
         variants={item}
-        className="mt-4 max-w-[48ch] font-body text-base leading-relaxed text-brand-navy-900/70 sm:text-[17px]"
+        className="mt-6 max-w-[46ch] font-body text-base font-semibold leading-relaxed text-brand-navy-900/70 sm:text-[17px]"
       >
-        One platform for cybersecurity, AI, web development, mobile apps, game
-        development, IoT, robotics, embedded systems, cloud, PCB design, and
-        professional security audits.
+        One platform for Cybersecurity, AI, Web Development, Mobile Apps,
+        Game Development, IoT, Robotics, Embedded Systems, Cloud, PCB
+        Design, and Professional Security Audits.
       </motion.p>
 
-      {/* CTAs — restored to original pair and order */}
+      {/* CTAs */}
       <motion.div
         variants={item}
-        className="mt-28 flex flex-wrap items-center gap-7 sm:mt-32 lg:mt-36"
+        className="mt-10 flex flex-wrap items-center gap-5"
       >
         <button
           onClick={() => scrollToSection("courses")}
@@ -83,7 +85,7 @@ export default function HeroContent() {
           className="group inline-flex items-center gap-2.5 rounded-pill border border-[#22C55E] bg-white px-7 py-3.5 font-display text-[15px] font-bold text-[#22C55E] transition-colors duration-300 hover:border-[#16A34A] hover:bg-[#F0FDF4]"
         >
           Explore Services
-          <ArrowUpRight className="h-4 w-4 text-[#22C55E] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          <ArrowUpRight className="h-4 w-4 text-[#22C55E] transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
         </button>
       </motion.div>
     </motion.div>
